@@ -1,0 +1,17 @@
+# INFINITYFREE COMPATIBLE .HTACCESS
+# Safe and tested for free hosting
+
+# Hide directory contents
+Options -Indexes
+
+# Make index.php the default page
+DirectoryIndex index.php
+
+# Block access to sensitive files
+<FilesMatch "\.(sql|log|env|htpasswd|ini|bak)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Set UTF-8 for all pages
+AddDefaultCharset UTF-8
